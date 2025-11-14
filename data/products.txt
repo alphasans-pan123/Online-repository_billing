@@ -1,0 +1,4 @@
+1,Laptop,55000.0
+2,Smartphone,25000.0
+3,Headphones,2000.0
+4,Smartwatch,4000.0
